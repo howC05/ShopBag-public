@@ -1,0 +1,275 @@
+.edit-product {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 90%;
+    padding: 30px 15px;
+    margin: 20px 30px;
+    border-radius: 6px;
+    background: white;
+    max-height: calc(100vh - 100px);
+    overflow-y: auto;
+    position: relative;
+}
+
+.edit-product h1 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.form-row {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.form-column {
+    flex: 1;
+}
+
+.edit-product-item-field {
+    width: 100%;
+    color: #000000;
+    font-size: 16px;
+}
+
+.edit-product-item-field input {
+    box-sizing: border-box;
+    width: 100%;
+    height: 50px;
+    border-radius: 4px;
+    padding-left: 15px;
+    border: 1px solid #c3c3c3;
+    outline: none;
+    color: #7b7b7b;
+    font-family: "Poppins";
+    font-size: 14px;
+}
+
+.edit-product-item-field input[type="radio"] {
+    width: auto;
+    height: auto;
+    margin-right: 10px;
+}
+
+.radio-group {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.edit-product-item-field textarea {
+    box-sizing: border-box;
+    width: 100%;
+    height: 200px;
+    border-radius: 4px;
+    padding: 10px;
+    border: 1px solid #c3c3c3;
+    outline: none;
+    color: #7b7b7b;
+    font-family: "Poppins";
+    font-size: 14px;
+    resize: vertical;
+}
+
+.form-column .edit-product-item-field {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-column .edit-product-item-field p {
+    margin-bottom: 8px;
+}
+
+.edit-product-selector {
+    padding: 10px;
+    width: 100%;
+    height: 50px;
+    font-size: 14px;
+    color: #7b7b7b;
+    border: 1px solid #c3c3c3;
+    border-radius: 4px;
+}
+
+.thumbnail-upload-product-img {
+    height: 200px;
+    width: 200px;
+    border-radius: 10px;
+    object-fit: contain;
+    margin: 0;
+    border: 1px solid #c3c3c3;
+}
+
+.button-row {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.back-button {
+    width: 160px;
+    height: 50px;
+    border-radius: 6px;
+    background-color: #f44336;
+    border: none;
+    cursor: pointer;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    flex-shrink: 0;
+}
+
+.back-button:hover{
+    background-color: #da190b;
+}
+
+.edit-product-button {
+    width: 160px;
+    height: 50px;
+    border-radius: 6px;
+    background-color: rgb(0, 119, 255);
+    border: none;
+    cursor: pointer;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    flex-shrink: 0;
+}
+
+.edit-product-button:hover{
+    background-color:#0056b3;
+}
+
+.material-checkbox-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 10px 0;
+}
+
+.material-checkbox-list label {
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+    color: #333;
+    font-family: "Poppins";
+    cursor: pointer;
+}
+
+.material-checkbox-list input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    margin-right: 10px;
+    accent-color: #0077ff;
+}
+
+.edit-product-modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+.edit-product-modal {
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.18);
+    padding: 32px 32px 24px 32px;
+    min-width: 320px;
+    max-width: 90vw;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.edit-product-modal h2 {
+    margin-top: 0;
+    margin-bottom: 16px;
+    color: #28a745;
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+.edit-product-modal p {
+    color: #333;
+    font-size: 1.1rem;
+    margin-bottom: 24px;
+}
+
+.edit-product-ok-btn {
+    padding: 10px 28px;
+    background-color: #28a745;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.edit-product-ok-btn:hover {
+    background-color: #218838;
+}
+
+@media(max-width : 800px){
+    .edit-product {
+        width: auto;
+        padding: 30px;
+        margin: 20px;
+    }
+
+    .form-row {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .edit-product-item-field input {
+        height: 40px;
+        font-size: 12px;
+    }
+
+    .button-row {
+        flex-direction: row;
+        justify-content: center;
+    }
+
+    .back-button, .edit-product-button {
+        width: 160px;
+    }
+}
+
+.spinner-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: rgba(255, 255, 255, 0.8);
+}
+
+.spinner {
+    width: 50px;
+    height: 50px;
+    border: 5px solid rgba(0, 0, 0, 0.1);
+    border-top: 5px solid #3498db;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}

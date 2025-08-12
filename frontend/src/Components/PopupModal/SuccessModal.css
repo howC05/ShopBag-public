@@ -1,0 +1,67 @@
+.success-modal {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #e8f5e9; /* Light green background */
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    width: 400px;
+    max-width: 90%;
+    padding: 20px;
+    z-index: 1000;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.message {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #4caf50;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.close-button {
+    display: flex;
+    justify-content: center;
+}
+
+.success-modal-body {
+    font-size: 1rem;
+    color: #333333;
+    text-align: center;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.success-modal-footer {
+    display: flex;
+    justify-content: center;
+}
+
+.success-modal-button {
+    background-color: #4caf50;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    padding: 10px 20px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.success-modal-button:hover {
+    background-color: #45a049;
+}
+
+.success-modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 999;
+}

@@ -1,0 +1,153 @@
+/* General styling for the profile container */
+.profile-container {
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    background-color: #ffffff;
+    font-family: 'Arial', sans-serif;
+}
+
+/* Styling for the header */
+.profile-container h1 {
+    color: #333333;
+    text-align: center;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+}
+
+/* Styling for the info section */
+.profile-info {
+    padding: 10px;
+    color: #555;
+}
+
+/* Styling for paragraphs in the info section for better alignment */
+.profile-info p {
+    margin: 10px 0;
+    line-height: 1.6; /* Improves readability */
+}
+
+/* Specific styling for data values */
+.data-value {
+    display: inline-block;
+    padding: 5px 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+    min-width: 50%; /* Ensures a consistent width */
+    text-align: left; /* Aligns the data text to the right */
+    font-size: 16px;
+}
+
+/* Bold styling for labels */
+.profile-info strong {
+    color: #333;
+    margin-right: 5px;
+    float: left; /* Aligns labels to the left */
+    width: 30%; /* Fixed width for labels */
+    text-align: left; /* Aligns the label text to the left */
+    clear: both; /* Ensures no overlap with data values */
+}
+
+/* Styling for the save and cancel button */
+.save-button {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    gap: 10px;
+    margin-right: 10px;
+}
+
+.cancel-button {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #ff0000;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.cancel-button:hover {
+    background-color: #ca0000;
+}
+
+.profile-spinner-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(255, 255, 255);
+}
+
+.profile-spinner {
+    width: 50px;
+    height: 50px;
+    border: 5px solid rgba(0, 0, 0, 0.1);
+    border-top: 5px solid #3498db; /* Spinner color */
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+.phone-error-message {
+    color: red;
+    font-size: 0.9em;
+    margin-top: 4px;
+    margin-bottom: 8px;
+    margin-left: 180px;
+}
+
+@media (max-width: 600px) {
+  .profile-container {
+    max-width: 98vw;
+    margin: 10px auto;
+    padding: 8px;
+  }
+  .profile-container h1 {
+    font-size: 1.3em;
+    padding-bottom: 6px;
+  }
+  .profile-info {
+    padding: 2px;
+    font-size: 0.98em;
+  }
+  .profile-info strong {
+    width: 40%;
+    font-size: 1em;
+  }
+  .data-value {
+    min-width: 80%;
+    font-size: 1em;
+    padding: 4px 6px;
+  }
+  .save-button, .cancel-button {
+    width: 100%;
+    margin: 8px 0 0 0;
+    font-size: 1em;
+    padding: 10px 0;
+  }
+  .phone-error-message {
+    margin-left: 0;
+    font-size: 0.95em;
+  }
+}

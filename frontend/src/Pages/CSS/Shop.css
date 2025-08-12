@@ -1,0 +1,168 @@
+.shop {
+    padding: 40px 20px;
+    background-color: #f9f9f9;
+    text-align: center;
+    /* background: linear-gradient(180deg, white, rgb(255, 233, 193) 60%); */
+}
+
+.shop h1 {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.shop hr {
+    width: 80px;
+    height: 4px;
+    background-color: #0077ff;
+    border: none;
+    margin: 0 auto 30px;
+    border-radius: 2px;
+}
+
+.category-filter {
+    position: relative;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.filter-btn {
+    background-color: #0077ff;
+    color: rgb(255, 255, 255);
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 10px;
+    cursor: pointer;
+    border: none;
+    outline: none; /* Removes outline */
+    margin-bottom: 10px;
+}
+
+.filter-btn:hover {
+    background-color: #0060ce;
+}
+
+.category-dropdown {
+    position: absolute;
+    top: 100%;
+    right: 0; /* Align to the right */
+    background-color: #f9f9f9;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 100;
+    display: none;
+    border-radius: 10px;
+    padding: 15px;
+}
+
+.category-dropdown.show {
+    display: block; /* Show dropdown when active */
+}
+
+.category-option {
+    text-align: left;
+    margin-bottom: 10px;
+}
+
+.category-option label {
+    font-size: 14px;
+    display: block; /* Make label a block to take full width */
+    padding: 8px 0; /* Add padding for clickable area */
+    cursor: pointer;
+}
+
+.category-option label:hover {
+    background-color: #f1f1f1; /* Hover effect for each option */
+    border-radius: 5px; /* Match dropdown border-radius */
+}
+
+.category-dropdown input {
+    margin-left: 10px;
+}
+
+.shop-items {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    justify-content: center;
+}
+
+.shop-item {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    padding: 16px;
+    width: 300px;
+    height: 350px;
+    transition: transform 0.3s ease;
+    text-align: left;
+    position: relative;
+}
+
+.shop-item:hover {
+    transform: translateY(-5px);
+}
+
+.item-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.shop-item p {
+    font-size: 16px;
+    font-weight: 600;
+    margin: 8px 0;
+    color: #333;
+}
+
+/* Loading spinner */
+.shop-spinner-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 200px;
+    width: 100%;
+}
+
+.shop-spinner {
+    width: 40px;
+    height: 40px;
+    border: 4px solid #f3f3f3;
+    border-top: 4px solid #007bff;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+@media(max-width: 767px) {
+    .shop-items {
+        justify-content: flex-start;
+    }
+
+    .shop-item {
+        width: 100%;
+        max-width: 400px;
+        margin-bottom: 20px;
+    }
+
+    .shop h1 {
+        font-size: 24px;
+    }
+
+    .item-prices {
+        font-size: 12px;
+    }
+
+    .item-stock {
+        font-size: 12px;
+    }
+}

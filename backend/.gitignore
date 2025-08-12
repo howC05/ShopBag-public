@@ -1,0 +1,14 @@
+# Firebase service account key
+backend/shopbag-64c5e-firebase-adminsdk-fbsvc-0722886ca2.json
+node_modules/
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store
+uploads/*
+!uploads/.gitkeep

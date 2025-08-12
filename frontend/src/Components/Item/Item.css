@@ -1,0 +1,152 @@
+.item {
+    width: 350px;
+}
+
+.item p {
+    margin: 6px 0px;
+}
+
+.item-price {
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.item-price-original {
+    color: black;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.item-price-discounted {
+    color: black;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.item:hover {
+    transform: scale(1.05);
+    transition: 0.6s;
+}
+
+.item-prices {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+}
+
+.item-price-original {
+    color: #333;
+}
+
+.item-price-original.discounted {
+    text-decoration: line-through;
+    color: #999;
+}
+
+.item-price-discounted {
+    color: #e91e63;
+    font-weight: bold;
+}
+
+.item-stock {
+    position: absolute;
+    bottom: 10px;
+    left: 10px;          
+    font-size: 14px;
+    color: #999;
+}
+
+.in-stock {
+    font-size: 16px;
+    font-weight: 600;
+    color: #4caf50;
+}
+
+.out-of-stock {
+    font-size: 16px;
+    font-weight: 600;
+    color: #f44336;
+}
+
+.customize-btn {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    background-color: #057aff;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 20px;
+    width: auto;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.customize-btn:hover {
+    background-color: #0369df;
+    transform: scale(1.05);
+}
+
+.customize-btn:focus {
+    outline: none;
+}
+
+.customize-btn:active {
+    transform: scale(1);
+}
+
+.add-to-cart-btn {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    background-color: #ffa705;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 20px;
+    width: auto;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.add-to-cart-btn:hover {
+    background-color: #ff8c00;
+    transform: scale(1.05);
+}
+
+.add-to-cart-btn:focus {
+    outline: none;
+}
+
+.add-to-cart-btn:active {
+    transform: scale(1);
+}
+
+.n-a-btn {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    background-color: #d3d3d3;
+    color: #7f7f7f;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 20px;
+    width: auto;
+    cursor: not-allowed;
+    transition: background-color 0.3s ease;
+}
+
+.n-a-btn:disabled {
+    background-color: #d3d3d3;
+    color: #a1a1a1;
+    cursor: not-allowed;
+}
